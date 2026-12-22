@@ -4,9 +4,10 @@ Effective date: 22 December 2026
 Publisher: Sumit Labs  
 Contact: sksumit8954@gmail.com
 
+
 ## Summary
 
-Text To Speech Offline reads text aloud on your PC. It does not collect, send or sell your personal data. All voices and AI models are included in the app, so it needs no internet to read, type by voice or summarise. The only internet use is when you buy or check Plus through the Microsoft Store, and when you choose "Open from a link" (see below). Neither sends your text.
+Text To Speech Offline reads text aloud on your PC. It does not collect, send or sell your personal data. Reading, voice typing and summaries all run on your PC and do not need the internet once the voice or model is on your PC. The app includes an English voice; other voices and models are downloaded the first time you choose them. The only internet use is that download, buying or checking Plus through the Microsoft Store, and "Open from a link" (see below). None of these sends your text.
 
 ## What the app does with your data
 
@@ -23,7 +24,7 @@ Text To Speech Offline reads text aloud on your PC. It does not collect, send or
 - **Settings.** Your theme, voice and speed choices are saved in a small file on your PC (`%LOCALAPPDATA%\VoiceReader\settings.json`). They are not sent anywhere.
 - **No account.** You do not need to sign in or give any personal information.
 - **No tracking.** The app has no analytics, advertising or crash-reporting service built in.
-- **Voices are included.** Every voice, the voice-typing model and the summary models are part of the app package. The app does not download voices and contacts no server of ours.
+- **Voice downloads.** When you choose a voice, the voice-typing model or an AI model that is not on your PC yet, the app downloads that file from GitHub Releases (github.com, run by GitHub, Inc., a Microsoft company) and checks it against a built-in fingerprint. GitHub sees the request and your IP address, as any website does, under its own privacy statement (<https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement>). Nothing about you or your text is sent with the request. We run no server and receive no information about the download.
 - **Your text never leaves your PC.** Reading, generating speech and saving audio all happen on your device, for every voice.
 
 ## Microsoft Store
@@ -49,5 +50,4 @@ Flashcards are made on this PC from your text; nothing is sent anywhere and the 
 Library sync (optional, off by default): if you turn it on, Text To Speech Offline copies your saved texts, reading positions, bookmarks and notes into a folder you choose (for example in OneDrive). That folder is then synced by OneDrive or whatever program you use, under that provider's own terms. Text To Speech Offline itself sends nothing to any server. Turning sync off leaves the files in the folder; delete them there if you want them gone.
 
 Open from a link (only when you use it): Text To Speech Offline downloads the file from the web address you give, so that service (OneDrive, Google, Dropbox and so on) sees the request from your PC, as it would from a browser. Nothing else is sent. Text To Speech Offline does not sign in to your accounts.
-
 Purchases: payments for Text To Speech Offline Plus are handled entirely by the Microsoft Store. Text To Speech Offline only asks the Store whether Plus is active and receives no payment details.
